@@ -1,4 +1,3 @@
 Welcome to the Nameless-Link wiki!
 
-Index:
-* [Self-hosting guide]()
+Please see the sidebar for all contents.

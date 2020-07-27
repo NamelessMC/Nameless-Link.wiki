@@ -39,6 +39,7 @@ In order to self-host the Nameless Link bot, there are a few key steps you must 
 
 4. Port Forward (if needed)
     * *Note: If you are not home-hosting, you can probably skip this step*
+    * **Only proceed if you understand what port forwarding is, and what it can cause.**
     * In order for the bot to communicate with the outside world, the internet needs to know where to point traffic going to it. 
     * Find your model of router (or a similar one) on [portforward.com](https://portforward.com/) and follow the instructions to forward a TCP port to your server.
     * Double check it is working by visiting [canyouseeme.org](https://canyouseeme.org).

@@ -41,7 +41,7 @@ In order to self-host the Nameless Link bot, there are a few key steps you must 
     * *Note: If you are not home-hosting, you can probably skip this step*
     * In order for the bot to communicate with the outside world, the internet needs to know where to point traffic going to it. 
     * Find your model of router (or a similar one) on [portforward.com](https://portforward.com/) and follow the instructions to forward a TCP port to your server.
-    * Double check it is working by visiting [canyouseeme.org](canyouseeme.org).
+    * Double check it is working by visiting [canyouseeme.org](https://canyouseeme.org).
 
 5. Run bot in `screen` session
    * This allows the bot to run 24/7 on your server.

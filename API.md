@@ -2,7 +2,7 @@
 responses:
 * `success`
 
-### `POST` `/roleChance`
+### `POST` `/roleChange`
 request (json object):
 * `guild_id` - Discord guild id
 * `user_id` - Discord user id

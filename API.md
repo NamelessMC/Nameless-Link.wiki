@@ -17,3 +17,4 @@ responses:
 * `invuser` - User does not exist or is not in specified guild
 * `notlinked` - Bot is not linked to website for this guild
 * `unauthorized` - Invalid API key
+* `invrole`

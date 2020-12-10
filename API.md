@@ -18,3 +18,4 @@ responses:
 * `notlinked` - Bot is not linked to website for this guild
 * `unauthorized` - Invalid API key
 * `invrole`
+* `success`

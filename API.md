@@ -18,5 +18,5 @@ responses:
 * `notlinked` - Bot is not linked to website for this guild
 * `unauthorized` - Invalid API key
 * `invrole`
-* `hierarchy` - Just a warning, not an error. Means that the bot could not add/remove one or more roles because it is higher than the bot role. There may be other, lower roles assigned successfully.
+* `hierarchy` - Just a warning, not an error. Means that the bot could not add/remove roles because they are higher than the bot role. If multiple roles are specified (add and remove) the other may have been changed successfully. 
 * `success`

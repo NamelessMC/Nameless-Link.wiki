@@ -6,7 +6,7 @@ Downsides of using the central bot instance:
 - in case of a backwards-incompatible change, the bot will break for you until you upgrade your website
 
 ## Stateless mode (recommended)
-Does not require a database, only allows one website and one Discord server. This is the easiest to set up and recommended for everyone hosting a bot for their website
+Does not require a database, only allows one website and one Discord server. This is the easiest to set up and recommended for everyone hosting a bot for their website.
 
 ### Using docker (recommended)
 1. Download the [example stateless docker-compose file](https://github.com/NamelessMC/Nameless-Link/blob/master/docker-compose.prod-stateless.yaml)

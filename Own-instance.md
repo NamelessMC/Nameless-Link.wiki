@@ -4,3 +4,15 @@ Downsides of using the central bot instance:
 - you give your API key to us
 - it may go down unexpectedly
 - in case of a backwards-incompatible change, the bot will break for you until you upgrade your website
+
+
+## Using docker (recommended)
+
+
+## Manually
+
+1. Install Java 11 or higher (e.g. `apt install openjdk-11-jre-headless`)
+2. Download the bot jar file [here](https://ci.derkad.es/job/Nameless%20Link/) or compile it yourself by cloning the repository and running `mvn package shade:shade`
+3. Set [environment variables](https://github.com/NamelessMC/Nameless-Link/wiki/Environment-variables) then start the bot using `java -jar yourfile.jar`
+
+There is no systemd service file available at this time.

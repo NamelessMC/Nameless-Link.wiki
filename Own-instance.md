@@ -1,1 +1,1 @@
-see https://github.com/NamelessMC/Nameless-Link/wiki/Installation-guide
+[click here](https://github.com/NamelessMC/Nameless-Link/wiki/Installation-guide)

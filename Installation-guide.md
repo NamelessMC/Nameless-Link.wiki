@@ -3,7 +3,7 @@ Downsides of using the central bot instance:
 - it may go down unexpectedly
 - in case of a backwards-incompatible change, the bot will break for you until you upgrade your website
 
-Only self-host if you know what you're doing, we only provide limited support for self-hosting.
+Only self-host if you know what you're doing, we provide limited support for self-hosting.
 
 ## Stateless mode (recommended)
 Does not require a database, only allows one website and one Discord server. This is the easiest to set up and recommended for everyone hosting a bot for their website.

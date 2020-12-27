@@ -9,7 +9,7 @@ Downsides of using the central bot instance:
 Does not require a database, only allows one website and one Discord server. This is the easiest to set up and recommended for everyone hosting a bot for their website.
 
 ### Using docker (recommended)
-1. Download the [example stateless docker-compose file](https://github.com/NamelessMC/Nameless-Link/blob/master/docker-compose.prod-stateless.yaml)
+1. Download the [example stateless docker-compose file](https://github.com/NamelessMC/Nameless-Link/blob/master/docker-compose.prod-stateless.yaml) and save it as `docker-compose.yaml`
 2. Fill in the required settings and read the comments about making the bot accessible outside of the container
 3. Start in foreground using `docker-compose up`. If it works, start in background using `docker-compose up -d`.
 
@@ -23,7 +23,7 @@ Does not require a database, only allows one website and one Discord server. Thi
 This is what we use to host the central bot.
 
 ### Using docker
-1. Download the [example postgres docker-compose file](https://github.com/NamelessMC/Nameless-Link/blob/master/docker-compose.prod-postgres.yaml)
+1. Download the [example postgres docker-compose file](https://github.com/NamelessMC/Nameless-Link/blob/master/docker-compose.prod-postgres.yaml) and save it as `docker-compose.yaml`
 2. Fill in the required settings and read the comments about making the bot accessible outside of the container
 3. Start in foreground using `docker-compose up`. If it works, start in background using `docker-compose up -d`.
 

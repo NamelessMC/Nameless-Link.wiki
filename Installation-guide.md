@@ -16,8 +16,37 @@ Does not require a database, only allows one website and one Discord server. Thi
 ### Manually
 
 1. Install Java 11 or higher (e.g. `apt install openjdk-11-jre-headless`)
-2. Download the bot jar file [here](https://ci.derkad.es/job/Nameless%20Link/) or compile it yourself by cloning the repository and running `mvn package shade:shade`
-3. Set [environment variables](https://github.com/NamelessMC/Nameless-Link/wiki/Environment-variables) then start the bot using `java -jar yourfile.jar`
+2. Create and enter a directory for the bot files, e.g. `/opt/nameless/discord`
+3. Download the bot jar file [here](https://ci.derkad.es/job/Nameless%20Link/)
+   ```
+   curl -o Nameless-Link.jar https://ci.derkad.es/job/Nameless%20Link/lastStableBuild/artifact/target/Nameless-Link.jar
+   ```
+4. Create a script to launch the bot (e.g. start.sh). Set [environment variables](https://github.com/NamelessMC/Nameless-Link/wiki/Environment-variables) then start the bot using `java -jar Nameless-Link.jar`. Example:
+   ```
+   export BOT_URL="http://localhost:27362"
+   export WEBSERVER_PORT="27362"
+   export API_URL="enter nameless api url here"
+   export GUILD_ID="enter discord server id here"
+   export DISCORD_TOKEN="enter bot token here"
+   java -jar Nameless-Link.jar
+5. Try running the script using `bash start.sh`
+6. If it works, create a systemd unit file to run it as a daemon at startup. Example, might need changing:
+   ```
+   [Unit]
+   Description=Nameless Link Bot Service.
+
+   [Service]
+   Type=simple
+   ExecStart=/bin/bash /opt/nameless/discord/start.sh
+
+   [Install]
+   WantedBy=multi-user.target
+   ```
+   1. Put contents above in file `/etc/systemd/system/nlink.service`
+   2. Run `chmod 644 /etc/systemd/system/nlink.service`
+   3. Run `systemctl start nlink` and `systemctl status nlink`
+
+<!-- Thanks to Akutasan on discord for parts of these instructions -->
 
 ## Database mode
 This is what we use to host the central bot.

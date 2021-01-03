@@ -10,7 +10,7 @@
 
 In order for Discord to know which website user is associated with each discord member, people who wish to have their ranks synced must link their accounts using the following steps.
 
-1. Open `Account - Profile Settings` and click `Link` in the Discord link section.
+1. Open `Account > Profile Settings` and click `Link` in the Discord link section.
 2. Follow the instructions and send the specified command to the bot.
 
 If you ever change your Discord username, you can update it on the website using the `!updateusername` command. This may be done automatically in the future.

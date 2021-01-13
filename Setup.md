@@ -1,4 +1,4 @@
-*Requires [NamelessMC](https://github.com/NamelessMC/Nameless) v2 pre-8.*
+*Requires [NamelessMC](https://github.com/NamelessMC/Nameless) v2 pre-9.*
 
 ## Invite the bot to your guild & Discord setup
 

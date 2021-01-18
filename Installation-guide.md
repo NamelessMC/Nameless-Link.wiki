@@ -22,7 +22,7 @@ Does not require a database, only allows one website and one Discord server. Thi
    curl -o Nameless-Link.jar https://ci.derkad.es/job/Nameless%20Link/lastStableBuild/artifact/target/Nameless-Link.jar
    ```-->
 4. Create a script to launch the bot (e.g. start.sh). Set [environment variables](https://github.com/NamelessMC/Nameless-Link/wiki/Environment-variables) then start the bot using `java -jar Nameless-Link.jar`. Example:
-   ```bash
+   ```sh
    #!/bin/bash
    set -e
    export BOT_URL="http://localhost:27362"
@@ -33,7 +33,7 @@ Does not require a database, only allows one website and one Discord server. Thi
    java -jar Nameless-Link.jar
 5. Try running the script using `bash start.sh`
 6. If it works, create a systemd unit file to run it as a daemon at startup. Example, might need changing:
-   ```
+   ```systemd
    [Unit]
    Description=Nameless Link Bot Service.
 

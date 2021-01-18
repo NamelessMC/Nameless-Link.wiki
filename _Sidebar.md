@@ -3,6 +3,7 @@
 
 ### For sysadmins
 [Versioning](https://github.com/NamelessMC/Nameless-Link/wiki/Versioning)<br>
+[Updates](https://github.com/NamelessMC/Nameless-Link/wiki/Updates)<br>
 [Installation guide](https://github.com/NamelessMC/Nameless-Link/wiki/Installation-guide)<br>
 [Environment variables](https://github.com/NamelessMC/Nameless-Link/wiki/Environment-variables)<br>
 

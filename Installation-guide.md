@@ -14,6 +14,7 @@ Does not require a database, only allows one website and one Discord server. Thi
 3. Start in foreground using `docker-compose up`. If it works, start in background using `docker-compose up -d`.
 
 ### Manually
+Assuming a standard Linux environment. Hosting on Windows is possible but not supported.
 
 1. Install Java 11 or higher (e.g. `apt install openjdk-11-jre-headless`)
 2. Create and enter a directory for the bot files, e.g. `/opt/nameless/discord`

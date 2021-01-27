@@ -58,4 +58,5 @@ This is what we use to host the central bot.
 2. Fill in the required settings and read the comments about making the bot accessible outside of the container
 3. Start in foreground using `docker-compose up`. If it works, start in background using `docker-compose up -d`.
 
-There is no systemd service file or example start script available at this time.
+### Manually
+It requires a postgres database initialized with [these tables](https://github.com/NamelessMC/Nameless-Link/blob/master/postgres-docker/db.sql). You'll need to figure out yourself how to install everything.

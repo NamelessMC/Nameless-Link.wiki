@@ -1,15 +1,21 @@
+### Basic settings
 | Variable | Description
 | - | -
-`BOT_URL` | URL which the website can use to reach this bot
-`WEBSERVER_PORT` | Port to run bot webserver on
-`WEBSERVER_INTERFACE` | Default `127.0.0.1`, interface to bind the webserver to
-`DISCORD_TOKEN` | Discord bot API token
-`SKIP_SETTINGS_UPDATE` | Set to anything to stop the bot from sending settings to connected websites. Useful for large bot instances.
-`STORAGE_TYPE` | `stateless` or `postgres`
+`BOT_URL` | URL which the website can use to reach this bot, for example `http://localhost:27362` (so the URL of the bot webserver, not the website URL)
+`WEBSERVER_PORT` | Port to run bot webserver on, for example 27362
+`WEBSERVER_INTERFACE` | Default `127.0.0.1`*, interface to bind the webserver to. *Defaults to `0.0.0.0` in docker for obvious reasons.
+`DISCORD_TOKEN` | Discord bot API token, create one in [Discord developer console](https://discord.com/developers/applications/)
 `API_URL` | API URL, stateless mode only. See StaffCP > Configuration > API
 `GUILD_ID` | Guild id, stateless mode only
-`POSTGRES_HOSTNAME` | default `localhost`, postgres mode only
-`POSTGRES_PORT` | default `5432`, postgres mode only
-`POSTGRES_NAME` | postgres mode only
-`POSTGRES_USERNAME` | postgres mode only
-`POSTGRES_PASSWORD` | postgres mode only
+`DEFAULT_LANGUAGE` | Default language when the user has not set their own language or it could not be retrieved. See [this directory](https://github.com/NamelessMC/Nameless-Link/tree/master/src/main/resources/languages) for a list of languages, enter the language code without .json (default `en_UK`)
+
+### Advanced
+| Variable | Description
+| - | -
+`STORAGE_TYPE` | `stateless` or `postgres`
+`SKIP_SETTINGS_UPDATE` | Set to anything to stop the bot from sending settings to connected websites. Useful for large bot instances.
+`POSTGRES_HOSTNAME` | default `localhost`
+`POSTGRES_PORT` | default `5432`
+`POSTGRES_NAME` | database name
+`POSTGRES_USERNAME` |
+`POSTGRES_PASSWORD` | 

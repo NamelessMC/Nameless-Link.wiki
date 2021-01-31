@@ -6,6 +6,8 @@
 2. Send the command `!apiurl <guild id> <api url>` to the bot user. To get the bot ID, enable developer mode in discord then right click your discord server. You can find the API URL in Panel > Configuration > API
 3. You can now enable Discord integration in Panel > Integrations > Discord
 
+Note: By using the invite link above you use our Nameless-Link bot instance. This means we store your website API key, see [this page](https://github.com/NamelessMC/Nameless-Link/wiki/Official-instance-data-storage) for more information. If you know a thing or two about systems administration you might want to [host the bot yourself](https://github.com/NamelessMC/Nameless-Link/wiki/Installation-guide).
+
 ## Link NamelessMC and Discord accounts
 
 In order for Discord to know which website user is associated with each discord member, people who wish to have their ranks synced must link their accounts using the following steps.

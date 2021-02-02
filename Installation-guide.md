@@ -1,7 +1,10 @@
-Downsides of using the central bot instance:
-- you give your API key to us
-- it may go down unexpectedly
-- in case of a backwards-incompatible change, the bot will break for you until you upgrade your website
+Probably don't self-host if:
+- Your first thought is to look for a free hosting service or managed discord bot hosting
+- You need environment-specific help for getting the bot up and running
+
+Consider self-hosting if:
+- You already host the website on a VPS or your owj infrastructure
+- Privacy and security is important to you and you know what do to to ensure this
 
 Only self-host if you know what you're doing, we provide limited support for self-hosting.
 

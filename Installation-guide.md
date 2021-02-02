@@ -4,7 +4,7 @@ Probably don't self-host if:
 
 Consider self-hosting if:
 - You already host the website on a VPS or your own infrastructure
-- Privacy and security is important to you and you know what do to to ensure this
+- Privacy and security is important to you and you know what to do to ensure this
 
 Only self-host if you know what you're doing, we provide limited support for self-hosting.
 

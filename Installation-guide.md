@@ -50,7 +50,8 @@ Assuming a standard Linux environment. Hosting on Windows is possible but not su
    ```
    1. Put contents above in file `/etc/systemd/system/nlink.service`
    2. Run `chmod 644 /etc/systemd/system/nlink.service`
-   3. Run `systemctl start nlink` and `systemctl status nlink`. To start the service on boot, run `systemctl enable nlink`
+   3. Run `systemctl start nlink` and `systemctl status nlink`.
+   4. To start the service on boot, run `systemctl enable nlink`
 
 <!-- Thanks to Akutasan on discord for parts of these instructions -->
 

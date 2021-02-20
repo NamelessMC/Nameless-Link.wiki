@@ -8,6 +8,7 @@
 `API_URL` | API URL, stateless mode only. See StaffCP > Configuration > API
 `GUILD_ID` | Guild id, stateless mode only
 `DEFAULT_LANGUAGE` | Default language when the user has not set their own language or it could not be retrieved. See [this directory](https://github.com/NamelessMC/Nameless-Link/tree/master/src/main/resources/languages) for a list of languages, enter the language code without .json (default `en_UK`)
+`DEFAULT_COMMAND_PREFIX` (1.2+) | Command prefix to use when not configured per server. In stateless mode, this default will always be used. "!" is used if not configured.
 
 ### Advanced
 | Variable | Description

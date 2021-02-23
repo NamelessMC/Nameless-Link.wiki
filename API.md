@@ -11,7 +11,7 @@ request (json object):
 * `add_role_id` - Id of role to remove from this user
 
 responses:
-* `badparameter`
+* `badparameter` - Missing or invalid parameter, see above
 * `error` - Bot internal error, not the API caller's fault
 * `invguild` - Guild does not exist or bot is not in guild
 * `invuser` - User does not exist or is not in specified guild

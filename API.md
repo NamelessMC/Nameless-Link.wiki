@@ -27,7 +27,7 @@ request (json object):
 * `guild_id` - Discord guild id
 * `user_id` - Discord user id
 * `api_key` - Website API key
-* `roles` - object
+* `roles` - array of objects
     * `id` - role id
     * `action` - 'add' or 'remove'
 

@@ -5,7 +5,7 @@ Your discord server id, website api url and a timestamp when it was last used.
 In a postgresql database in a VM on [Derkades](https://github.com/Derkades)'s server. The data is also backed up to several off-site locations, encrypted client-side to ensure privacy.
 
 ### For how long?
-The data is immediately deleted if you run the !unlink command. It is also deleted within a couple weeks if you kick the bot from your server. However, the data may stick around for a while in backups (up to a year). 
+The data is immediately deleted if you run the !unlink command. It is also deleted within a couple weeks if you kick the bot from your server. However, the data may stick around for a while in encrypted backups (up to a year). 
 
 ### Can my data be deleted immediately from backup?
 No, we do not delete backups before they naturally expire. Please change your API key instead.

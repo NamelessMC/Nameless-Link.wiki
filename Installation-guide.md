@@ -6,7 +6,7 @@ Consider self-hosting if:
 - You already host the website on a VPS or your own infrastructure
 - Privacy and security is important to you and you know what to do to ensure this
 
-Only self-host if you know what you're doing, we provide limited support for self-hosting.
+Only self-host if you know what you're doing, we provide limited (read: no) support for self-hosting.
 
 ## Stateless mode (recommended)
 Does not require a database, only allows one website and one Discord server. This is the easiest to set up and recommended for everyone hosting a bot for their website.

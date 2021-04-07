@@ -22,7 +22,7 @@ responses:
 * `success`
 
 
-### `POST` `/roleChange` (1.3)
+### `POST` `/roleChange` (2.0)
 request (json object):
 * `guild_id` - Discord guild id
 * `user_id` - Discord user id

@@ -38,6 +38,5 @@ responses:
 * `invuser` - User does not exist or is not in specified guild
 * `notlinked` - Bot is not linked to website for this guild
 * `unauthorized` - Invalid API key
-* `invrole`
-* `partsuccess` - Just a warning, not an error. Means that the bot could not add/remove some roles because they are higher than the bot role. If multiple roles are specified, others may have been changed successfully. 
+* `partsuccess` - Just a warning, not an error. Means that the bot could not add/remove some roles because they are higher than the bot role or the role id is invalid. If multiple roles are specified, others may have been changed successfully. 
 * `fullsuccess` - All roles have been added/removed successfully

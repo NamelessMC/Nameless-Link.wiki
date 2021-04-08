@@ -15,3 +15,4 @@ No changes required for stateless installations.
 * Postgres variable names changed to be consistent with [library/postgres](https://hub.docker.com/_/postgres)
     * `POSTGRES_USERNAME` -> `POSTGRES_USER`
     * `POSTGRES_NAME` -> `POSTGRES_DB`
+* Member intent now required (unless `DISABLE_MEMBERS_INTENT` is set)

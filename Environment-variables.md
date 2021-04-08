@@ -21,3 +21,4 @@
 `POSTGRES_USERNAME` |
 `POSTGRES_PASSWORD` | 
 `DISABLE_MEMBERS_INTENT` (2.0+) | Set (to anything) to disable members intent requirement. Group sync will break.
+`UPDATE_SETTINGS_THREADS` (2.0+) | numbers of threads to use for updating bot settings at startup. default 2 (for <v2.0 default is 10)

@@ -10,7 +10,7 @@ docker-compose exec postgres psql -U <username> <database> --command "ALTER TABL
 ```
 No changes required for stateless installations.
 
-### 1.2 to 2.0 (unreleased)
+### 1.2 to 2.0
 * Breaking change to `roleChange` endpoint, requires website update (compatible with pr10+)
 * Postgres variable names changed to be consistent with [library/postgres](https://hub.docker.com/_/postgres)
     * `POSTGRES_USERNAME` -> `POSTGRES_USER`

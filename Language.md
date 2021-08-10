@@ -9,3 +9,5 @@ if a discord server is connected to a website:
 else:
     -> Default language as specified by the DEFAULT_LANGUAGE environment variable, set to en_UK for the centrally hosted bot 
 ```
+
+Please help translate at [translate.namelessmc.com](https://translate.namelessmc.com/projects/namelessmc/discord-bot/)!

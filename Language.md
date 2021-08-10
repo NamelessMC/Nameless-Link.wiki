@@ -11,3 +11,7 @@ else:
 ```
 
 Please help translate at [translate.namelessmc.com](https://translate.namelessmc.com/projects/namelessmc/discord-bot/)!
+
+<a href="https://translate.namelessmc.com/engage/namelessmc/">
+<img src="https://translate.namelessmc.com/widgets/namelessmc/-/discord-bot/multi-auto.svg" alt="Translation status" />
+</a>

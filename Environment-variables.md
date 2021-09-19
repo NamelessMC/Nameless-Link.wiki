@@ -14,7 +14,7 @@
 | Variable | Description
 | - | -
 `STORAGE_TYPE` | `stateless` or `postgres`
-`SKIP_SETTINGS_UPDATE` | Set to anything to stop the bot from sending settings to connected websites. Useful for large bot instances.
+`SKIP_SETTINGS_UPDATE` (<=2.0) | Set to anything to stop the bot from sending settings to connected websites. Useful for large bot instances.
 `POSTGRES_HOSTNAME` | default `localhost`
 `POSTGRES_PORT` | default `5432`
 `POSTGRES_NAME` | database name

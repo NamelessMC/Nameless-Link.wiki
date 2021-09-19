@@ -8,7 +8,7 @@
 `API_URL` | API URL, stateless mode only. See StaffCP > Configuration > API
 `GUILD_ID` | Guild id, stateless mode only
 `DEFAULT_LANGUAGE` | Default language when the user has not set their own language or it could not be retrieved. See [this directory](https://github.com/NamelessMC/Nameless-Link/tree/master/src/main/resources/languages) for a list of languages, enter the language code without .json (default `en_UK`)
-`DEFAULT_COMMAND_PREFIX` (1.2+) | Command prefix to use when not configured per guild. In stateless mode, this default will always be used. "!" is used if not configured.
+`DEFAULT_COMMAND_PREFIX` (1.2-2.0 only) | Command prefix to use when not configured per guild. In stateless mode, this default will always be used. "!" is used if not configured.
 
 ### Advanced
 | Variable | Description
@@ -21,5 +21,5 @@
 `POSTGRES_USERNAME` |
 `POSTGRES_PASSWORD` | 
 `DISABLE_MEMBERS_INTENT` (2.0+) | Set (to anything) to disable members intent requirement. Group sync will break.
-`UPDATE_SETTINGS_THREADS` (2.0+) | numbers of threads to use for updating bot settings at startup. default 2 (for <v2.0 default is 10)
+`UPDATE_SETTINGS_THREADS` (2.0 only) | numbers of threads to use for updating bot settings at startup. default 2 (<v2.0 always uses 10)
 `SHARDS` (2.0+) | Amount of shards to use, default is 1

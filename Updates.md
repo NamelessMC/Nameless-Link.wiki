@@ -16,3 +16,6 @@ No changes required for stateless installations.
     * `POSTGRES_USERNAME` -> `POSTGRES_USER`
     * `POSTGRES_NAME` -> `POSTGRES_DB`
 * Members intent now required (unless `DISABLE_MEMBERS_INTENT` is set)
+
+## 2.0 to 2.1 (unreleased)
+TODO: add instructions for removing command prefix column

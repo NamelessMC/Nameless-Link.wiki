@@ -17,5 +17,6 @@ No changes required for stateless installations.
     * `POSTGRES_NAME` -> `POSTGRES_DB`
 * Members intent now required (unless `DISABLE_MEMBERS_INTENT` is set)
 
-## 2.0 to 2.1 (unreleased)
-TODO: add instructions for removing command prefix column
+## 2.0 to 3
+* Environment variables `SKIP_SETTINGS_UPDATE` and `DEFAULT_COMMAND_PREFIX` were removed
+* The `command_prefix` column in the `connections` table is no longer used, feel free to remove it.

@@ -3,7 +3,7 @@
 ## Invite the bot to your guild & Discord setup
 
 1. [Invite the bot using this link](https://namelessmc.com/discord-bot-invite). *You are required to have the "Manage Roles" permission in the guild in order to invite the bot.*
-2. Send the command `!apiurl <guild id> <api url>` to the bot user. To get the bot ID, enable developer mode in discord then right click your discord server. You can find the API URL in Panel > Configuration > API
+2. Run the command `/apiurl <api url>` in your Discord server (not in DMs!). You can find the API URL in StaffCP > Configuration > API
 3. You can now enable Discord integration in Panel > Integrations > Discord
 
 Note: By using the invite link above you use our Nameless-Link bot instance. This means we store your website API key, see [this page](https://github.com/NamelessMC/Nameless-Link/wiki/Official-instance-data-storage) for more information. If you know a thing or two about systems administration you might want to [host the bot yourself](https://github.com/NamelessMC/Nameless-Link/wiki/Installation-guide).

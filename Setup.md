@@ -15,7 +15,7 @@ In order for Discord to know which website user is associated with each discord 
 1. Open `Account > Profile Settings` and click `Link` in the Discord link section.
 2. Follow the instructions and send the specified command to the bot.
 
-If you ever change your Discord username, you can update it on the website using the `!updateusername` command. This command has to be run in a Discord server, not in a DM to the bot. Username sync may be done automatically in the future.
+If you ever change your Discord username, you can update it on the website using the `/updateusername` command. This command has to be run in a Discord server, not in a DM to the bot. Username sync may be done automatically in the future.
 
 ## Group sync
 In order for the bot to know which Discord role to assign to each NamelessMC group, you must setup the [Discord Role ID](https://discordhelp.net/role-id) for any groups you want to sync. To do this, open Panel > Configuration > API > Group Sync and match Discord roles to NamelessMC groups.

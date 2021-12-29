@@ -1,5 +1,3 @@
-*Requires [NamelessMC](https://github.com/NamelessMC/Nameless) v2 pre-11.*
-
 ## Invite the bot to your guild & Discord setup
 
 1. [Invite the bot using this link](https://namelessmc.com/discord-bot-invite). *You are required to have the "Manage Roles" permission in the guild in order to invite the bot.*

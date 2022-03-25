@@ -56,7 +56,7 @@ Assuming a standard Linux environment. Hosting on Windows is possible but not su
 <!-- Thanks to Akutasan on discord for parts of these instructions -->
 
 ## Database mode
-This is what we use to host the central bot.
+This is what we use to host the central bot. You should probably use stateless mode instead.
 
 ### Using docker
 1. Download the [example postgres docker-compose file](https://raw.githubusercontent.com/NamelessMC/Nameless-Link/master/docker-compose.prod-postgres.yaml) and save it as `docker-compose.yaml` (right click the link -> save as)

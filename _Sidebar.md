@@ -1,6 +1,7 @@
 ### For users
 [Setup and usage](https://github.com/NamelessMC/Nameless-Link/wiki/Setup)<br>
 [Language](https://github.com/NamelessMC/Nameless-Link/wiki/Language)<br>
+[Invite link](https://github.com/NamelessMC/Nameless-Link/wiki/Invite-link)<br>
 
 ### For sysadmins
 [Versioning](https://github.com/NamelessMC/Nameless-Link/wiki/Versioning)<br>

@@ -8,18 +8,15 @@ Consider self-hosting if:
 
 Only self-host if you know what you're doing, we provide limited (read: no) support for self-hosting.
 
-## Stateless mode (recommended)
-Does not require a database, only allows one website and one Discord server. This is the easiest to set up and recommended for everyone hosting a bot for their website.
-
-### Using docker (recommended)
+## Option 1: Using docker
 1. Download the [example stateless docker-compose file](https://raw.githubusercontent.com/NamelessMC/Nameless-Link/master/docker-compose.prod-stateless.yaml) and save it as `docker-compose.yaml` (right click the link -> save as)
 2. Fill in the required settings and read the comments about making the bot accessible outside of the container
 3. Start in foreground using `docker-compose up`. If it works, start in background using `docker-compose up -d`.
 
-### Manually
+## Option 2: Manually
 Assuming a standard Linux environment. Hosting on Windows is possible but not supported.
 
-1. Install Java 11 or higher (e.g. `apt install openjdk-17-jre-headless`)
+1. Install Java 11 or higher (Debian/Ubuntu: `apt install openjdk-17-jre-headless`)
 2. Create and enter a directory for the bot files, e.g. `/opt/nameless/discord`
 3. Download the bot jar file [here](https://ci.rkslot.nl/job/Nameless%20Link/)
    <!--```
@@ -54,14 +51,3 @@ Assuming a standard Linux environment. Hosting on Windows is possible but not su
    4. To start the service on boot, run `systemctl enable nlink`
 
 <!-- Thanks to Akutasan on discord for parts of these instructions -->
-
-## Database mode
-This is what we use to host the central bot. You should probably use stateless mode instead.
-
-### Using docker
-1. Download the [example postgres docker-compose file](https://raw.githubusercontent.com/NamelessMC/Nameless-Link/master/docker-compose.prod-postgres.yaml) and save it as `docker-compose.yaml` (right click the link -> save as)
-2. Fill in the required settings and read the comments about making the bot accessible outside of the container
-3. Start in foreground using `docker-compose up`. If it works, start in background using `docker-compose up -d`.
-
-### Manually
-It requires a postgres database initialized with [these tables](https://github.com/NamelessMC/Nameless-Link/blob/master/postgres-docker/db.sql). You'll need to figure out yourself how to install everything.

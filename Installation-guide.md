@@ -1,10 +1,4 @@
-Probably don't self-host if:
-- Your first thought is to look for a free hosting service or managed discord bot hosting
-- You need environment-specific help for getting the bot up and running
-
-Consider self-hosting if:
-- You already host the website on a VPS or your own infrastructure
-- Privacy and security is important to you and you know what to do to ensure this
+We don't provide support for self-hosting. If you don't know what these installation instructions mean, consider using [our hosted bot](https://github.com/NamelessMC/Nameless-Link/wiki/Setup) instead.
 
 Only self-host if you know what you're doing, we provide limited (read: no) support for self-hosting.
 

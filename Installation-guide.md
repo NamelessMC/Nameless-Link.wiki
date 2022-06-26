@@ -5,7 +5,7 @@ Only self-host if you know what you're doing, we provide limited (read: no) supp
 Before you get started, create a bot in the [Discord Developer Portal](https://discord.com/developers). You need the bot token and [invite link](https://github.com/NamelessMC/Nameless-Link/wiki/Invite-link).
 
 ## Option 1: Using docker
-1. Download the [example stateless docker-compose file](https://raw.githubusercontent.com/NamelessMC/Nameless-Link/master/docker-compose.prod-stateless.yaml) and save it as `docker-compose.yaml` (right click the link -> save as)
+1. Download the [example stateless docker-compose file](https://raw.githubusercontent.com/NamelessMC/Nameless-Link/4/docker-compose.prod-stateless.yaml) and save it as `docker-compose.yaml` (right click the link -> save as)
 2. Fill in the required settings and read the comments about making the bot accessible outside of the container
 3. Start in foreground using `docker-compose up`. If it works, start in background using `docker-compose up -d
 

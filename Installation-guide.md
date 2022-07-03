@@ -1,7 +1,5 @@
 We don't provide support for self-hosting. If you don't know what these installation instructions mean, consider using [our hosted bot](https://github.com/NamelessMC/Nameless-Link/wiki/Setup) instead.
 
-Only self-host if you know what you're doing, we provide limited (read: no) support for self-hosting.
-
 Before you get started, create a bot in the [Discord Developer Portal](https://discord.com/developers). You need the bot token and [invite link](https://github.com/NamelessMC/Nameless-Link/wiki/Invite-link).
 
 ## Option 1: Using docker

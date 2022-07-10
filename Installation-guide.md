@@ -23,6 +23,7 @@ Assuming a standard Linux environment. Hosting on Windows is possible but not su
    export BOT_URL="http://localhost:27362"
    export WEBSERVER_PORT="27362"
    export API_URL="enter nameless api url here"
+   export API_KEY="enter nameless api key here"
    export GUILD_ID="enter discord server id here"
    export DISCORD_TOKEN="enter bot token here"
    java -jar /path/to/Nameless-Link.jar # it's important that this is an absolute path if you intend to run this script from a systemd unit file!

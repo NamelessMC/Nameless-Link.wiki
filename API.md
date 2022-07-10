@@ -56,7 +56,7 @@ response
 * `role_changes` - array of objects
     * `user_id`
     * `role_id`
-    * `status
+    * `status` - see below
 
 Possible `status` responses:
 * `bad_request`,  HTTP 400 - Missing or invalid parameter

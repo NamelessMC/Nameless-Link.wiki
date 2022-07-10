@@ -1,4 +1,4 @@
-## Official instance (pr13)
+## Official instance (v2-pr13 only)
 https://namelessmc.com/discord-bot-invite
 
 ## Official testing instance (currently unused)

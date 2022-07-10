@@ -59,7 +59,7 @@ response
     * `status
 
 Possible `status` responses:
-* `bad_parameter`,  HTTP 400 - Missing or invalid parameter
+* `bad_request`,  HTTP 400 - Missing or invalid parameter
 * `not_linked`, HTTP 400
 * `unauthorized`, HTTP 401 - Invalid API key
 * `invalid_guild`, HTTP 400 - guild id is invalid or bot is not in guild

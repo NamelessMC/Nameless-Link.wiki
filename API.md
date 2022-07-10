@@ -2,7 +2,7 @@
 responses:
 * `success`
 
-### `POST` `/roleChange` (1.0-1.2)
+### `POST` `/roleChange` (v1.0, v1.1, v1.2)
 request (json object):
 * `guild_id` - Discord guild id
 * `user_id` - Discord user id
@@ -22,7 +22,7 @@ responses:
 * `success`
 
 
-### `POST` `/roleChange` (2.0)
+### `POST` `/roleChange` (v2, v3, v4)
 request (json object):
 * `guild_id` - Discord guild id
 * `user_id` - Discord user id
@@ -40,3 +40,35 @@ responses:
 * `unauthorized` - Invalid API key
 * `partsuccess` - Just a warning, not an error. Means that the bot could not add/remove some roles because they are higher than the bot role or the role id is invalid. If multiple roles are specified, others may have been changed successfully. 
 * `fullsuccess` - All roles have been added/removed successfully
+
+### `POST` `/roleChange` (v5)
+request (json object)
+* `guild_id` - Discord guild id
+* `api_key` - Website API key
+* `role_changes` - Array of objects
+    * `user_id` - Discord user id
+    * `role_id` - Discord role id
+    * `action` - string 'add' or 'remove'
+
+response
+* `status` string
+* `meta` may or may not be present to provide additional info
+* `role_changes` - array of objects
+    * `user_id`
+    * `role_id`
+    * `status
+
+Possible `error` responses:
+* `bad_parameter`,  HTTP 400 - Missing or invalid parameter, `meta` will contain more info
+* `not_linked`, HTTP 400
+* `unauthorized`, HTTP 401 - Invalid API key
+* `invalid_guild`, HTTP 400 - guild id is invalid or bot is not in guild
+* `invalid_user`, HTTP 400 - user id is invalid or user is not in guild
+* `partial_success`, HTTP 200 - some role changes applied successfully, but one or more couldn't because hierarchy error
+* `success`, HTTP 200 - all role changes applied successfully
+
+Possible `role_changes`->`status` responses:
+* `none` the role was already added or was already removed, no action was needed
+* `added` the role was added
+* `removed` the role was removed
+* `hierarchy` the bot could not add or remove the role because of hierarchy; the bot only has permission to modify roles below its own role.

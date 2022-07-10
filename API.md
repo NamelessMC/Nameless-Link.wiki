@@ -1,7 +1,9 @@
 ### `GET` `/status`
-responses:
-* `success`
-
+Response (`/text/plain`)
+```
+success
+```
+(no newline)
 ### `POST` `/roleChange` (v1.0, v1.1, v1.2)
 request (json object):
 * `guild_id` - Discord guild id
@@ -42,7 +44,7 @@ responses:
 * `fullsuccess` - All roles have been added/removed successfully
 
 ### `POST` `/roleChange` (v5)
-request (json object)
+Request (json object)
 * `guild_id` - Discord guild id
 * `api_key` - Website API key
 * `role_changes` - Array of objects
@@ -50,7 +52,7 @@ request (json object)
     * `role_id` - Discord role id
     * `action` - string 'add' or 'remove'
 
-response
+Response (`application/json`)
 * `status` string
 * `meta` may or may not be present to provide additional info
 * `role_changes` - array of objects

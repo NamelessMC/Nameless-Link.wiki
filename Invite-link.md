@@ -1,7 +1,7 @@
-## Official instance (pr12)
+## Official instance (pr13)
 https://namelessmc.com/discord-bot-invite
 
-## Official testing instance (pr13)
+## Official testing instance (currently unused)
 https://discord.com/api/oauth2/authorize?client_id=773305478842286081&permissions=0&scope=bot%20applications.commands
 
 ## Self-hosting

@@ -1,4 +1,4 @@
-### `GET` `/status`
+### `GET` `/status` (v1.0, v1.1, v1.2, v2.0, v3, v4, v5)
 Response (`/text/plain`)
 ```
 success
@@ -43,7 +43,9 @@ responses:
 * `partsuccess` - Just a warning, not an error. Means that the bot could not add/remove some roles because they are higher than the bot role or the role id is invalid. If multiple roles are specified, others may have been changed successfully. 
 * `fullsuccess` - All roles have been added/removed successfully
 
-### `POST` `/roleChange` (v5)
+### `POST` `/applyRoleChanges` (v5)
+This API method replaces `/roleChange` from earlier versions. The old endpoint with v4
+
 Request (json object)
 * `guild_id` - Discord guild id
 * `api_key` - Website API key

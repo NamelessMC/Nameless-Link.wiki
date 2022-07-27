@@ -5,6 +5,8 @@ success
 ```
 (no newline)
 ### `POST` `/roleChange` (v1.0, v1.1, v1.2)
+warning: this description is for old versions, please read on for the newer endpoint description
+
 request (json object):
 * `guild_id` - Discord guild id
 * `user_id` - Discord user id
@@ -24,8 +26,10 @@ responses:
 * `success`
 
 
-### `POST` `/roleChange` (v2, v3, v4)
-request (json object):
+### `POST` `/roleChange` (v2, v3, v4, v5)
+Warning: this endpoint is deprecated, consider using applyRoleChanges instead
+
+Request (json object):
 * `guild_id` - Discord guild id
 * `user_id` - Discord user id
 * `api_key` - Website API key
@@ -33,7 +37,7 @@ request (json object):
     * `id` - role id
     * `action` - 'add' or 'remove'
 
-responses:
+Responses:
 * `badparameter` - Missing or invalid parameter, see above
 * `error` - Bot internal error, not the API caller's fault
 * `invguild` - Guild does not exist or bot is not in guild
@@ -44,7 +48,7 @@ responses:
 * `fullsuccess` - All roles have been added/removed successfully
 
 ### `POST` `/applyRoleChanges` (v5)
-This API method replaces `/roleChange` from earlier versions. The old endpoint with v4
+This API method replaces `/roleChange` from earlier versions. The old endpoint is still available for backwards compatibility.
 
 Request (json object)
 * `guild_id` - Discord guild id

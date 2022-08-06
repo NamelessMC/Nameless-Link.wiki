@@ -1,5 +1,7 @@
 ## Using psql
-TODO
+```
+docker compose exec postgres psql -U postgres
+```
 
 ## Creating table
 ```sql

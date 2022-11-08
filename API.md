@@ -77,6 +77,6 @@ Possible `role_changes`->`status` responses:
 * `none` the role was already added or was already removed, no action was needed
 * `added` the role was added
 * `removed` the role was removed
-* `hierarchy` the bot could not add or remove the role because of hierarchy; the bot only has permission to modify roles below its own role.
+* `no_permission` the bot could not add or remove the role because of role hierarchy; the bot only has permission to modify roles below its own role.
 * `invalid_user` user id is invalid or user is not member of guild
 * `invalid_role` role id is invalid

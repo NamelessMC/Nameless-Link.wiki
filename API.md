@@ -26,8 +26,8 @@ responses:
 * `success`
 
 
-### `POST` `/roleChange` (v2, v3, v4, ~v5)
-Warning: this endpoint is deprecated since v5, consider using applyRoleChanges instead. Due to excessive load, the official bot ignores roleChange requests by always responding with `fullsuccess` without doing anything. 
+### `POST` `/roleChange` (v2, v3, v4)
+Warning: this endpoint is deprecated, use applyRoleChanges instead. Due to excessive load, the official bot ignores roleChange requests by always responding with `fullsuccess` without doing anything. 
 
 Request (json object):
 * `guild_id` - Discord guild id
@@ -47,7 +47,7 @@ Responses:
 * `partsuccess` - Just a warning, not an error. Means that the bot could not add/remove some roles because they are higher than the bot role or the role id is invalid. If multiple roles are specified, others may have been changed successfully. 
 * `fullsuccess` - All roles have been added/removed successfully
 
-### `POST` `/applyRoleChanges` (v5)
+### `POST` `/applyRoleChanges` (since november 2022)
 This API method replaces `/roleChange`.
 
 Request (json object)

@@ -51,19 +51,19 @@ Responses:
 This API method replaces `/roleChange`.
 
 Request (json object)
-* `guild_id` - Discord guild id
+* `guild_id` - Discord guild id **string**
 * `api_key` - Website API key
 * `role_changes` - Array of objects
-    * `user_id` - Discord user id
-    * `role_id` - Discord role id
+    * `user_id` - Discord user id **string**
+    * `role_id` - Discord role id **string**
     * `action` - string 'add' or 'remove'
 
 Response (`application/json`)
 * `status` string
 * `meta` may or may not be present to provide additional info. Only meant for developers, do not display this to end users (except for log files etc)
 * `role_changes` - array of objects
-    * `user_id`
-    * `role_id`
+    * `user_id` **string**
+    * `role_id` **string**
     * `status` - see below
 
 Possible `status` responses:

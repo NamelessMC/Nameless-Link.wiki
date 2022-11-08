@@ -26,8 +26,8 @@ responses:
 * `success`
 
 
-### `POST` `/roleChange` (v2, v3, v4, v5)
-Warning: this endpoint is deprecated, consider using applyRoleChanges instead
+### `POST` `/roleChange` (v2, v3, v4, ~v5)
+Warning: this endpoint is deprecated since v5, consider using applyRoleChanges instead. Due to excessive load, the official bot ignores roleChange requests by always responding with `fullsuccess` without doing anything. 
 
 Request (json object):
 * `guild_id` - Discord guild id
@@ -48,7 +48,7 @@ Responses:
 * `fullsuccess` - All roles have been added/removed successfully
 
 ### `POST` `/applyRoleChanges` (v5)
-This API method replaces `/roleChange` from earlier versions. The old endpoint is still available for backwards compatibility, but it always returns "fullsuccess" and does nothing.
+This API method replaces `/roleChange`.
 
 Request (json object)
 * `guild_id` - Discord guild id

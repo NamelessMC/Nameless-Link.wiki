@@ -71,9 +71,7 @@ Possible `status` responses:
 * `not_linked`, HTTP 400
 * `unauthorized`, HTTP 401 - Invalid API key
 * `invalid_guild`, HTTP 400 - guild id is invalid or bot is not in guild
-
-* `partial_success`, HTTP 200 - some role changes applied successfully, but one or more couldn't because hierarchy error
-* `success`, HTTP 200 - all role changes applied successfully
+* `success`, HTTP 200 - **NOTE** some roles changes may not have been applied successfully, also check status for every role change!
 
 Possible `role_changes`->`status` responses:
 * `none` the role was already added or was already removed, no action was needed

@@ -60,7 +60,7 @@ Request (json object)
 
 Response (`application/json`)
 * `status` string
-* `meta` may or may not be present to provide additional info
+* `meta` may or may not be present to provide additional info. Only meant for developers, do not display this to end users
 * `role_changes` - array of objects
     * `user_id`
     * `role_id`

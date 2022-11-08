@@ -48,7 +48,7 @@ Responses:
 * `fullsuccess` - All roles have been added/removed successfully
 
 ### `POST` `/applyRoleChanges` (v5)
-This API method replaces `/roleChange` from earlier versions. The old endpoint is still available for backwards compatibility.
+This API method replaces `/roleChange` from earlier versions. The old endpoint is still available for backwards compatibility, but it always returns "fullsuccess" and does nothing.
 
 Request (json object)
 * `guild_id` - Discord guild id

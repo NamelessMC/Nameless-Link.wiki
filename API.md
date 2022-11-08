@@ -47,7 +47,7 @@ Responses:
 * `partsuccess` - Just a warning, not an error. Means that the bot could not add/remove some roles because they are higher than the bot role or the role id is invalid. If multiple roles are specified, others may have been changed successfully. 
 * `fullsuccess` - All roles have been added/removed successfully
 
-### `POST` `/applyRoleChanges` (since november 2022)
+### `POST` `/applyRoleChanges` (v4, since 2022-11-08)
 This API method replaces `/roleChange`.
 
 Request (json object)

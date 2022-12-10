@@ -12,6 +12,7 @@
 ### Advanced
 | Variable | Description
 | - | -
+`API_DEBUG` | Set to `true` to enable API debug mode
 `STORAGE_TYPE` | `stateless` or `postgres`
 `POSTGRES_HOSTNAME` | default `localhost`
 `POSTGRES_PORT` | default `5432`

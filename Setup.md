@@ -18,6 +18,6 @@ If you ever change your Discord username, you can update it on the website using
 ## Group sync
 The bot needs to know which Discord role to assign to each NamelessMC group. To configure this, open StaffCP > Configuration > API > Group Sync and match Discord roles to NamelessMC groups.
 
-Make sure the bot role is set to be higher than the highest role you want the bot to manipulate. For example, if you want the bot to be able to sync all roles, drag the bot role all the way to the top. For security reasons it is recommended to leave it below any admin or moderator roles with dangerous permissions. This way, if a malicious person compromises the bot they won't have full access to your Discord server.
+Make sure the bot role is set to be higher than the highest role you want the bot to manipulate. For example, if you want the bot to be able to sync all roles, drag the bot role all the way to the top. For security reasons it is recommended to leave it below any admin or moderator roles with dangerous permissions. This way, if a malicious person compromises the bot or website, they won't have full access to your Discord server.
 
 Roles are synced in both directions.

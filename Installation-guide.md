@@ -46,3 +46,7 @@ Assuming a standard Linux environment. Hosting on Windows is possible but not su
    4. To start the service on boot, run `systemctl enable nlink`
 
 <!-- Thanks to Akutasan on discord for parts of these instructions -->
+
+## After installation
+
+Proceed with the standard [setup instructions](https://github.com/NamelessMC/Nameless-Link/wiki/Setup). Skip the `/apiurl` command step.

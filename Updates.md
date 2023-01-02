@@ -25,3 +25,6 @@ No changes required for stateless installations.
 ## v3 to v4
 * Drops v2-pr12 support, adds v2-pr13 support
 * API key is now configured separately, with a corresponding database column or environment variable 
+
+## v4 to v5
+- Docker image `XMX` environment variable removed, set `JAVA_TOOL_OPTIONS` instead.

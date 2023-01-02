@@ -8,4 +8,5 @@ https://discord.com/api/oauth2/authorize?client_id=773305478842286081&permission
 Generate an invite link with the following settings:
 
 Scopes: `bot`,`applications.commands`
+
 Permissions: `Manage Roles`, `Manage Nicknames`

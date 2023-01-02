@@ -28,3 +28,4 @@ No changes required for stateless installations.
 
 ## v4 to v5
 - Docker image `XMX` environment variable removed, set `JAVA_TOOL_OPTIONS` instead.
+- Add `username_sync` boolean column: `"ALTER TABLE connections ADD COLUMN username_sync BOOLEAN DEFAULT FALSE;"`

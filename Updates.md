@@ -27,5 +27,5 @@ No changes required for stateless installations.
 * API key is now configured separately, with a corresponding database column or environment variable 
 
 ## v4 to v5
-- Docker image `XMX` environment variable removed, set `JAVA_TOOL_OPTIONS` instead.
-- Add `username_sync` boolean column: `"ALTER TABLE connections ADD COLUMN username_sync BOOLEAN DEFAULT FALSE;"`
+- Docker only: `XMX` environment variable removed, set `JAVA_TOOL_OPTIONS` instead.
+- Postgres only: Add `username_sync` boolean column: `"ALTER TABLE connections ADD COLUMN username_sync BOOLEAN DEFAULT FALSE;"`

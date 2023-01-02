@@ -30,3 +30,4 @@ No changes required for stateless installations.
 - Docker only: `XMX` environment variable removed, set `JAVA_TOOL_OPTIONS` instead.
 - Postgres only: Add `username_sync` boolean column: `ALTER TABLE connections ADD COLUMN username_sync BOOLEAN DEFAULT FALSE;`
 - `NICKNAME_MANAGE` permission is now required
+- `DISABLE_MEMBERS_INTENT` has been removed, members intent is now required

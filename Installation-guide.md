@@ -49,4 +49,4 @@ Assuming a standard Linux environment. Hosting on Windows is possible but not su
 
 ## After installation
 
-Proceed with the standard [setup instructions](https://github.com/NamelessMC/Nameless-Link/wiki/Setup). Skip the `/apiurl` command step.
+Proceed with the standard [setup instructions](https://github.com/NamelessMC/Nameless-Link/wiki/Setup). Skip the `/configure` command step.

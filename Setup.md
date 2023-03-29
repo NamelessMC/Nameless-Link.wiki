@@ -1,6 +1,6 @@
 ## Invite the bot to your guild & Discord setup
 
-1. [Invite the bot using this link](https://namelessmc.com/discord-bot-invite). *You are required to have the "Manage Roles" permission in the guild in order to invite the bot.*
+1. [Invite the bot using this link](https://namelessmc.com/discord-bot-invite). *You are required to have the "Manage Server" permission in the guild in order to invite the bot.*
 2. Use the `/configure link` in your Discord server (not in DMs!) to connect the bot to your website. You can find the API URL and API key in StaffCP > Configuration > API
 3. You can now enable Discord integration in Panel > Integrations > Discord
 

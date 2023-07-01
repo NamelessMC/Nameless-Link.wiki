@@ -12,9 +12,9 @@ Assuming a standard Linux environment. Hosting on Windows is possible but not su
 
 1. Install Java 17 or higher (Debian/Ubuntu: `apt install openjdk-17-jre-headless`)
 2. Create and enter a directory for the bot files, e.g. `/opt/nameless/discord`
-3. Download the bot jar file [here](https://ci.rkslot.nl/job/Nameless%20Link%20v4/)
+3. Download the bot jar file:
    <!--```
-   curl -o Nameless-Link.jar https://ci.rkslot.nl/job/Nameless%20Link%20v4/lastStableBuild/artifact/target/Nameless-Link.jar
+   curl -o Nameless-Link.jar https://ci.rkslot.nl/job/Nameless%20Link%20v5/lastStableBuild/artifact/target/Nameless-Link.jar
    ```-->
 4. Create a script to launch the bot (e.g. start.sh). Set [environment variables](https://github.com/NamelessMC/Nameless-Link/wiki/Environment-variables) then start the bot using `java -jar Nameless-Link.jar`. Example:
    ```sh

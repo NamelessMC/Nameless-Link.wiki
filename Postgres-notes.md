@@ -11,6 +11,7 @@ CREATE TABLE connections (
   api_url TEXT NOT NULL,
   api_key TEXT NOT NULL, 
   last_use BIGINT NOT NULL,
+  username_sync BOOLEAN NULL DEFAULT false,
   UNIQUE(api_url, api_key)
 );
 ```

@@ -80,3 +80,11 @@ Possible `role_changes`->`status` responses:
 * `no_permission` the bot could not add or remove the role because of role hierarchy; the bot only has permission to modify roles below its own role.
 * `invalid_user` user id is invalid or user is not member of guild
 * `invalid_role` role id is invalid
+
+### POST `/sendDirectMessage` (v5 since 2024-06-08)
+
+Request (json object):
+* `guild_id` number
+* `user_id` number
+* `api_key` string
+* `message` string

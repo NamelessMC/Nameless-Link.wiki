@@ -3,7 +3,7 @@
 | - | -
 `BOT_URL` | URL which the website can use to reach this bot, for example `http://localhost:27362` (so the URL of the bot webserver, not the website URL)
 `WEBSERVER_PORT` | Port to run bot webserver on, for example 27362
-`WEBSERVER_INTERFACE` | Default `127.0.0.1`*, interface to bind the webserver to. *Defaults to `0.0.0.0` in docker for obvious reasons.
+`WEBSERVER_BIND` | Default `127.0.0.1`*, interface to bind the webserver to. *Defaults to `0.0.0.0` in docker for obvious reasons.
 `DISCORD_TOKEN` | Discord bot API token, create one in [Discord developer console](https://discord.com/developers/applications/)
 `API_URL` | API URL, stateless mode only. See StaffCP > Configuration > API
 `GUILD_ID` | Guild id, stateless mode only

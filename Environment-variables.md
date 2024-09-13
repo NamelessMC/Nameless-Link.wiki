@@ -24,6 +24,7 @@
 `DISABLE_MEMBERS_INTENT` (2.0+) | Set (to anything) to disable members intent requirement. Group sync will break.
 `UPDATE_SETTINGS_THREADS` (2.0+) | numbers of threads to use for updating bot settings at startup. Default 2. <v2.0 always uses 10.
 `SHARDS` (2.0+) | Amount of shards to use, default is 1
+`ALLOW_LOCAL_ADDRESSES` (v4+) | Set (to anything) to allow private network addresses. This is not a security feature, there are ways to bypass the check. It is to help users who accidentally enter a local address.
 
 ### Legacy
 | Variable | Description

@@ -1,4 +1,4 @@
-We don't provide support for self-hosting. If you don't know what these installation instructions mean, consider using [our hosted bot](https://github.com/NamelessMC/Nameless-Link/wiki/Setup) instead.
+We can't provide extensive support for self-hosting. If you don't know what these installation instructions mean, consider using [our hosted bot](https://github.com/NamelessMC/Nameless-Link/wiki/Setup) instead.
 
 Before you get started, create a bot in the [Discord Developer Portal](https://discord.com/developers). You need the bot token and [invite link](https://github.com/NamelessMC/Nameless-Link/wiki/Invite-link).
 

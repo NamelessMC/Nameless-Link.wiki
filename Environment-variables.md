@@ -9,7 +9,8 @@
 `GUILD_ID` | Guild id, stateless mode only
 `ENABLE_USERNAME_SYNC` | When enabled, discord nicknames are set to NamelessMC usernames. Stateless mode only
 `DEFAULT_LANGUAGE` | Default language when the user has not set their own language or it could not be retrieved. See [this directory](https://github.com/NamelessMC/Nameless-Link/tree/4/src/main/resources/languages) for a list of languages, enter the language code without .json (default `en_UK`)
-
+`BOT_ACTIVITY_TYPE` (v5, from 2025-05-06) | one of PLAYING, LISTENING, WATCHING, COMPETING
+`BOT_ACTIVITY_MESSAGE` (v5, from 2025-05-06) | 
 
 ### Advanced
 | Variable | Description
@@ -25,8 +26,6 @@
 `UPDATE_SETTINGS_THREADS` (2.0+) | numbers of threads to use for updating bot settings at startup. Default 2. <v2.0 always uses 10.
 `SHARDS` (2.0+) | Amount of shards to use, default is 1
 `ALLOW_LOCAL_ADDRESSES` (v4+) | Set (to anything) to allow private network addresses. This is not a security feature, there are ways to bypass the check. It is to help users who accidentally enter a local address.
-`BOT_ACTIVITY_TYPE` (v5, from 2025-05-06) | one of PLAYING, LISTENING, WATCHING, COMPETING
-`BOT_ACTIVITY_MESSAGE` (v5, from 2025-05-06) | 
 
 ### Legacy
 | Variable | Description

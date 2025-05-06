@@ -25,7 +25,7 @@
 `UPDATE_SETTINGS_THREADS` (2.0+) | numbers of threads to use for updating bot settings at startup. Default 2. <v2.0 always uses 10.
 `SHARDS` (2.0+) | Amount of shards to use, default is 1
 `ALLOW_LOCAL_ADDRESSES` (v4+) | Set (to anything) to allow private network addresses. This is not a security feature, there are ways to bypass the check. It is to help users who accidentally enter a local address.
-`BOT_ACTIVITY_TYPE (v5, from 2025-05-06) | one of PLAYING, LISTENING, WATCHING, COMPETING
+`BOT_ACTIVITY_TYPE` (v5, from 2025-05-06) | one of PLAYING, LISTENING, WATCHING, COMPETING
 `BOT_ACTIVITY_MESSAGE` (v5, from 2025-05-06) | 
 
 ### Legacy

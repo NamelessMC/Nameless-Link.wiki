@@ -24,6 +24,7 @@ Assuming a standard Linux environment. Hosting on Windows is possible but not su
    export GUILD_ID="enter discord server id here"
    export DISCORD_TOKEN="enter bot token here"
    java -jar /path/to/Nameless-Link.jar # it's important that this is an absolute path if you intend to run this script from a systemd unit file!
+   ```
    If you create this file from Windows, run `dos2unix <file>` to convert line endings or you will end up with weird errors! 
 5. Try running the script using `bash start.sh`
 6. If it works, create a systemd unit file to run it as a daemon at startup. Example, might need changing:
